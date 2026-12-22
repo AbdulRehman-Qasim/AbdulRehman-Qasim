@@ -15,7 +15,7 @@
 <p>
   <a href="https://x.com/Maani1917"><img src="https://img.shields.io/badge/X-0b1b2b?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://www.threads.com/@ab.dulrehman2655"><img src="https://img.shields.io/badge/Threads-0b1b2b?style=for-the-badge&logo=threads&logoColor=white" alt="Threads" /></a>
-  <img src="https://img.shields.io/badge/Software%20Engineer%20%40%20DEP%20LLC-00D4FF?style=for-the-badge&labelColor=0b1b2b" alt="Software Engineer at DEP LLC" />
+  <a href="https://depllc.co/"><img src="https://img.shields.io/badge/Software%20Engineer%20%40%20DEP%20LLC-00D4FF?style=for-the-badge&labelColor=0b1b2b" alt="Software Engineer at DEP LLC" /></a>
   <img src="https://komarev.com/ghpvc/?username=AbdulRehman-Qasim&style=for-the-badge&color=00d4ff&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 <p>
@@ -31,14 +31,14 @@
 
 <h2><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Technologist.png" width="34" align="center" alt="" /> About Me</h2>
 
-I’m a Software Engineer at **DEP LLC** and a Full Stack Developer focused on building scalable web and mobile applications with modern technologies. My core experience spans **React.js, React Native, the MERN stack**, and backend systems powered by **Node.js** and REST APIs.
+I’m a Software Engineer at [**DEP LLC**](https://depllc.co/) and a Full Stack Developer focused on building scalable web and mobile applications with modern technologies. My core experience spans **React.js, React Native, the MERN stack**, and backend systems powered by **Node.js** and REST APIs.
 
 I care deeply about clean architecture, intuitive UI/UX, and products that are both technically strong and easy to use. I enjoy solving hard problems, integrating AI-driven features, and shipping reliable digital experiences.
 
 <table>
 <tr>
 <td><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Pushpin.png" width="22" alt="" /> <b>Currently</b></td>
-<td>Software Engineer at <b>DEP LLC</b></td>
+<td>Software Engineer at <a href="https://depllc.co/"><b>DEP LLC</b></a></td>
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Card%20File%20Box.png" width="22" alt="" /> <b>Previously</b></td>
