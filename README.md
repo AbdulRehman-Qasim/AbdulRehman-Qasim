@@ -110,7 +110,6 @@ I care deeply about clean architecture, intuitive UI/UX, and products that are b
   <img src="https://img.shields.io/badge/Supabase-0b1b2b?style=flat-square&logo=supabase" alt="Supabase" />
   <br/><br/>
   <a href="https://play.google.com/store/apps/details?id=com.lettech.convertunit"><img src="https://img.shields.io/badge/Google%20Play-Get%20it-01875F?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get it on Google Play" /></a>
-  <br/><sub>Published through my instructor's Google Play developer account.</sub>
 </td>
 </tr>
 </table>
