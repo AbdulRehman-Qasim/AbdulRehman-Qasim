@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<a href="https://abdullrehman.dev"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=760&lines=Building+scalable+web+%26+mobile+applications.;4+apps+live+on+Huawei+AppGallery+%F0%9F%93%B1;Crafting+clean+architecture+and+modern+UI%2FUX.;Turning+ideas+into+production-ready+products." alt="Typing SVG" /></a>
+<a href="https://abdullrehman.dev"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=760&lines=Building+scalable+web+%26+mobile+applications.;5+apps+live+on+AppGallery+%26+Google+Play+%F0%9F%93%B1;Crafting+clean+architecture+and+modern+UI%2FUX.;Turning+ideas+into+production-ready+products." alt="Typing SVG" /></a>
 
 <p>
   <a href="https://abdullrehman.dev"><img src="https://img.shields.io/badge/Web%20Portfolio-0b1b2b?style=for-the-badge&logo=googlechrome&logoColor=00D4FF" alt="Web Portfolio" /></a>
@@ -23,7 +23,7 @@
   <img src="https://img.shields.io/badge/Pronouns-he%2Fhim-0f172a?style=flat-square&labelColor=0b1b2b" alt="Pronouns" />
 </p>
 
-<img src="./assets/highlights.svg" width="100%" alt="Live stats: apps on AppGallery, public repositories, live web demos and total contributions" />
+<img src="./assets/highlights.svg" width="100%" alt="Live stats: published apps, public repositories, live web demos and total contributions" />
 
 </div>
 
@@ -46,7 +46,7 @@ I care deeply about clean architecture, intuitive UI/UX, and products that are b
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="22" alt="" /> <b>Shipping</b></td>
-<td>4 React Native apps published on the <b>Huawei AppGallery</b></td>
+<td>5 apps published on <b>Huawei AppGallery</b> and <b>Google Play</b></td>
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/High%20Voltage.png" width="22" alt="" /> <b>Focus</b></td>
@@ -56,7 +56,9 @@ I care deeply about clean architecture, intuitive UI/UX, and products that are b
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-<h2><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Mobile%20Phone.png" width="34" align="center" alt="" /> Published Apps — Huawei AppGallery</h2>
+<h2><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Mobile%20Phone.png" width="34" align="center" alt="" /> Published Apps</h2>
+
+<h3>Huawei AppGallery</h3>
 
 <table>
 <tr>
@@ -86,6 +88,29 @@ I care deeply about clean architecture, intuitive UI/UX, and products that are b
   <img src="./assets/apps/tasbeeh-icon.png" width="22" align="center" alt="" /> <b>Tasbeeh Pro</b><br/>
   <sub>Digital dhikr counter with targets, history, streaks and reminders.</sub><br/><br/>
   <a href="https://appgallery.huawei.com/app/C118181353"><img src="https://img.shields.io/badge/AppGallery-Get%20it-C8102E?style=flat-square" alt="Get it on AppGallery" /></a>
+</td>
+</tr>
+</table>
+
+<h3>Google Play</h3>
+
+<table>
+<tr>
+<td align="center" width="25%" valign="top">
+  <a href="https://play.google.com/store/apps/details?id=com.lettech.convertunit"><img src="./assets/apps/convertunits-phone.png" width="170" alt="Convert Units" /></a>
+</td>
+<td width="75%" valign="middle">
+  <img src="./assets/apps/convertunits-icon.png" width="28" align="center" alt="" /> <b>Convert Units</b><br/><br/>
+  An all-in-one, cross-platform unit converter for students and professionals, with fast, accurate conversions across
+  <b>physics, chemistry, mathematics, medical, finance and statistics</b>, plus tools like a number-system converter and range calculator.
+  <br/><br/>
+  <img src="https://img.shields.io/badge/React%20Native-0b1b2b?style=flat-square&logo=react" alt="React Native" />
+  <img src="https://img.shields.io/badge/Expo-0b1b2b?style=flat-square&logo=expo" alt="Expo" />
+  <img src="https://img.shields.io/badge/Redux-0b1b2b?style=flat-square&logo=redux" alt="Redux" />
+  <img src="https://img.shields.io/badge/Supabase-0b1b2b?style=flat-square&logo=supabase" alt="Supabase" />
+  <br/><br/>
+  <a href="https://play.google.com/store/apps/details?id=com.lettech.convertunit"><img src="https://img.shields.io/badge/Google%20Play-Get%20it-01875F?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get it on Google Play" /></a>
+  <br/><sub>Published through my instructor's Google Play developer account.</sub>
 </td>
 </tr>
 </table>

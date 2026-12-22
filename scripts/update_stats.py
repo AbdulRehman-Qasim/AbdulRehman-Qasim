@@ -24,7 +24,7 @@ from pathlib import Path
 # ----------------------------------------------------------------- settings
 USERNAME = os.environ.get("PROFILE_USER") or "AbdulRehman-Qasim"
 GH_BIN = os.environ.get("GH_BIN", "gh")
-PUBLISHED_APPS = 4                      # apps live on Huawei AppGallery (update when you publish more)
+PUBLISHED_APPS = 5                      # apps live on Huawei AppGallery + Google Play (update when you publish more)
 DEMO_EXCLUDE_SUFFIXES = ("-privacy",)   # privacy-policy pages are not counted as live demos
 ROOT = Path(__file__).resolve().parent.parent
 ASSETS = ROOT / "assets"
@@ -240,7 +240,7 @@ def city_svg(calendar, updated):
 def main():
     data = fetch()
     stats = [
-        (PUBLISHED_APPS, "Apps on AppGallery", "phone"),
+        (PUBLISHED_APPS, "Published Apps", "phone"),
         (data["repos"], "Public Repositories", "repo"),
         (data["demos"], "Live Web Demos", "globe"),
         (data["all_time"], "Total Contributions", "bolt"),
