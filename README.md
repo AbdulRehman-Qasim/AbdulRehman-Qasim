@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=760&lines=Building+scalable+web+%26+mobile+applications.;4+apps+live+on+Huawei+AppGallery+%F0%9F%93%B1;Crafting+clean+architecture+and+modern+UI%2FUX.;Turning+ideas+into+production-ready+products." alt="Typing SVG" />
+<a href="https://abdullrehman.dev"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=760&lines=Building+scalable+web+%26+mobile+applications.;4+apps+live+on+Huawei+AppGallery+%F0%9F%93%B1;Crafting+clean+architecture+and+modern+UI%2FUX.;Turning+ideas+into+production-ready+products." alt="Typing SVG" /></a>
 
 <p>
   <a href="https://abdullrehman.dev"><img src="https://img.shields.io/badge/Web%20Portfolio-0b1b2b?style=for-the-badge&logo=googlechrome&logoColor=00D4FF" alt="Web Portfolio" /></a>
@@ -23,41 +23,62 @@
   <img src="https://img.shields.io/badge/Pronouns-he%2Fhim-0f172a?style=flat-square&labelColor=0b1b2b" alt="Pronouns" />
 </p>
 
+<img src="./assets/highlights.svg" width="100%" alt="4 apps on AppGallery · 40+ public repositories · 10+ live web demos · 300+ contributions" />
+
 </div>
 
-## 👨‍💻 About Me
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-I’m a Software Engineer and Full Stack Developer at **Lipsum Technologies**, focused on building scalable web and mobile applications with modern technologies. My core experience spans **React.js, React Native, the MERN stack**, and backend systems powered by **Node.js** and REST APIs.
+<h2><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Technologist.png" width="34" align="center" alt="" /> About Me</h2>
 
-I care deeply about clean architecture, intuitive UI/UX, and products that are both technically strong and easy to use. I enjoy solving hard problems, integrating AI-driven features, and shipping reliable digital experiences — four of my mobile apps are live on the **Huawei AppGallery**.
+I’m a Software Engineer and Full Stack Developer focused on building scalable web and mobile applications with modern technologies. My core experience spans **React.js, React Native, the MERN stack**, and backend systems powered by **Node.js** and REST APIs.
 
-## 📱 Published Apps — Huawei AppGallery
+I care deeply about clean architecture, intuitive UI/UX, and products that are both technically strong and easy to use. I enjoy solving hard problems, integrating AI-driven features, and shipping reliable digital experiences.
+
+<table>
+<tr>
+<td><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Pushpin.png" width="22" alt="" /> <b>Currently</b></td>
+<td>Software Engineer at <a href="https://lipsumtechnologies.com/"><b>Lipsum Technologies</b></a>, Lahore</td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="22" alt="" /> <b>Shipping</b></td>
+<td>4 React Native apps published on the <b>Huawei AppGallery</b></td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/High%20Voltage.png" width="22" alt="" /> <b>Focus</b></td>
+<td>Full-stack web apps, cross-platform mobile apps and AI-powered features</td>
+</tr>
+</table>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+<h2><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Mobile%20Phone.png" width="34" align="center" alt="" /> Published Apps — Huawei AppGallery</h2>
 
 <table>
 <tr>
 <td align="center" width="25%" valign="top">
-  <img src="./assets/apps/hydroflow-screen.jpg" width="150" alt="HydroFlow screenshot" /><br/><br/>
+  <a href="https://appgallery.huawei.com/app/C118279881"><img src="./assets/apps/hydroflow-phone.png" width="170" alt="HydroFlow" /></a><br/><br/>
   <img src="./assets/apps/hydroflow-icon.png" width="22" align="center" alt="" /> <b>HydroFlow</b><br/>
   <sub>Track daily water intake, stay hydrated and build healthy habits.</sub><br/><br/>
   <a href="https://appgallery.huawei.com/app/C118279881"><img src="https://img.shields.io/badge/AppGallery-Get%20it-C8102E?style=flat-square" alt="Get it on AppGallery" /></a>
   <a href="https://github.com/AbdulRehman-Qasim/HydroFlow"><img src="https://img.shields.io/badge/Code-0b1b2b?style=flat-square&logo=github" alt="Source code" /></a>
 </td>
 <td align="center" width="25%" valign="top">
-  <img src="./assets/apps/qrmaster-screen.jpg" width="150" alt="QR Master screenshot" /><br/><br/>
+  <a href="https://appgallery.huawei.com/app/C118212423"><img src="./assets/apps/qrmaster-phone.png" width="170" alt="QR Master" /></a><br/><br/>
   <img src="./assets/apps/qrmaster-icon.png" width="22" align="center" alt="" /> <b>QR Master</b><br/>
   <sub>Scan, create and save QR codes instantly with a secure experience.</sub><br/><br/>
   <a href="https://appgallery.huawei.com/app/C118212423"><img src="https://img.shields.io/badge/AppGallery-Get%20it-C8102E?style=flat-square" alt="Get it on AppGallery" /></a>
   <a href="https://github.com/AbdulRehman-Qasim/QR-Master-QR_Code_Generator_Scanner"><img src="https://img.shields.io/badge/Code-0b1b2b?style=flat-square&logo=github" alt="Source code" /></a>
 </td>
 <td align="center" width="25%" valign="top">
-  <img src="./assets/apps/habitflow-screen.jpg" width="150" alt="HabitFlow screenshot" /><br/><br/>
+  <a href="https://appgallery.huawei.com/app/C118158993"><img src="./assets/apps/habitflow-phone.png" width="170" alt="HabitFlow" /></a><br/><br/>
   <img src="./assets/apps/habitflow-icon.png" width="22" align="center" alt="" /> <b>HabitFlow</b><br/>
   <sub>Build better habits with reminders, streaks, progress tracking and goals.</sub><br/><br/>
   <a href="https://appgallery.huawei.com/app/C118158993"><img src="https://img.shields.io/badge/AppGallery-Get%20it-C8102E?style=flat-square" alt="Get it on AppGallery" /></a>
   <a href="https://github.com/AbdulRehman-Qasim/HabitFlow-Daily_Habit_Tracker"><img src="https://img.shields.io/badge/Code-0b1b2b?style=flat-square&logo=github" alt="Source code" /></a>
 </td>
 <td align="center" width="25%" valign="top">
-  <img src="./assets/apps/tasbeeh-screen.jpg" width="150" alt="Tasbeeh Pro screenshot" /><br/><br/>
+  <a href="https://appgallery.huawei.com/app/C118181353"><img src="./assets/apps/tasbeeh-phone.png" width="170" alt="Tasbeeh Pro" /></a><br/><br/>
   <img src="./assets/apps/tasbeeh-icon.png" width="22" align="center" alt="" /> <b>Tasbeeh Pro</b><br/>
   <sub>Digital dhikr counter with targets, history, streaks and reminders.</sub><br/><br/>
   <a href="https://appgallery.huawei.com/app/C118181353"><img src="https://img.shields.io/badge/AppGallery-Get%20it-C8102E?style=flat-square" alt="Get it on AppGallery" /></a>
@@ -65,9 +86,11 @@ I care deeply about clean architecture, intuitive UI/UX, and products that are b
 </tr>
 </table>
 
-<p align="center"><sub>Built with React Native · Expo · TypeScript · NativeWind</sub></p>
+<p align="center"><sub>Built with React Native · Expo · TypeScript · NativeWind — tap any phone to open the app.</sub></p>
 
-## 🌐 Featured Web Projects
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+<h2><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Globe%20with%20Meridians.png" width="34" align="center" alt="" /> Featured Web Projects</h2>
 
 <table>
 <tr>
@@ -113,7 +136,7 @@ I care deeply about clean architecture, intuitive UI/UX, and products that are b
 </table>
 
 <details>
-<summary><b>➕ More projects</b></summary>
+<summary><b>🗂️ Click to see more projects</b></summary>
 <br/>
 
 | Project | What it is | Stack |
@@ -127,17 +150,25 @@ I care deeply about clean architecture, intuitive UI/UX, and products that are b
 
 </details>
 
-## 🛠️ Tech Stack
+<img src="./assets/divider.svg" width="100%" alt="" />
 
+<h2><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" width="34" align="center" alt="" /> Tech Stack</h2>
+
+<img src="./assets/tech-marquee.svg" width="100%" alt="React, React Native, Next.js, Node.js, Express, TypeScript, JavaScript, MongoDB, MySQL, Supabase, Firebase, Redux, Tailwind CSS, Expo, NativeWind, Docker, Azure, GitHub Actions, Figma, Postman" />
+
+<details open>
+<summary><b>Toolbox by category</b></summary>
+<br/>
 <table>
 <tr><td><b>Frontend</b></td><td><img src="https://skillicons.dev/icons?i=react,nextjs,js,ts,redux,tailwind,bootstrap,html,css" alt="Frontend skills" /></td></tr>
 <tr><td><b>Backend</b></td><td><img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,firebase,supabase" alt="Backend skills" /></td></tr>
-<tr><td><b>Mobile</b></td><td><img src="https://skillicons.dev/icons?i=react,androidstudio" alt="React Native, Android Studio" /> <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" height="48" alt="Expo" /></td></tr>
+<tr><td><b>Mobile</b></td><td><img src="https://skillicons.dev/icons?i=react,androidstudio" alt="React Native, Android Studio" /> <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" height="40" alt="Expo" /></td></tr>
 <tr><td><b>Cloud &amp; DevOps</b></td><td><img src="https://skillicons.dev/icons?i=azure,docker,githubactions" alt="Cloud and DevOps skills" /></td></tr>
 <tr><td><b>Tools</b></td><td><img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma" alt="Tools" /></td></tr>
 </table>
+</details>
 
-### 🌱 Currently Learning
+<h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Seedling.png" width="26" align="center" alt="" /> Currently Learning</h3>
 
 <p>
   <img src="https://img.shields.io/badge/Advanced%20System%20Design-0b1b2b?style=flat-square" alt="Advanced System Design" />
@@ -148,7 +179,9 @@ I care deeply about clean architecture, intuitive UI/UX, and products that are b
   <img src="https://img.shields.io/badge/Performance%20Optimization-0b1b2b?style=flat-square&logo=lighthouse&logoColor=F44B21" alt="Performance Optimization" />
 </p>
 
-## 📊 GitHub Insights
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+<h2><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="34" align="center" alt="" /> GitHub Insights</h2>
 
 <table>
 <tr>
@@ -172,12 +205,23 @@ I care deeply about clean architecture, intuitive UI/UX, and products that are b
   </picture>
 </div>
 
-## ⚙️ How I Work
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+<h2><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Gear.png" width="34" align="center" alt="" /> How I Work</h2>
 
 - **Clean architecture first** — maintainable, well-structured code that scales with the product.
 - **Performance and reliability** matter as much as visual polish.
 - **Ship it** — from idea to a published, production-ready app.
 
+<h2><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" width="34" align="center" alt="" /> Let's Work Together</h2>
+
+<p>
+  Have a web or mobile app idea? I'm always happy to talk about new projects and collaborations —
+  reach out by <a href="mailto:abdullrehmanmaan6@gmail.com"><b>email</b></a> or on
+  <a href="https://www.linkedin.com/in/muhammad-abdul-rehman-287400347/"><b>LinkedIn</b></a>,
+  or explore my <a href="https://abdullrehman.dev"><b>web</b></a> and <a href="https://www.abdulrehmann.tech/"><b>mobile</b></a> portfolios.
+</p>
+
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1d4ed8,50:06b6d4,100:0ea5e9&height=100&section=footer&text=&fontSize=0" width="100%" alt="" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1d4ed8,50:06b6d4,100:0ea5e9&height=140&section=footer&text=Thanks%20for%20visiting!&fontSize=30&fontColor=ffffff&animation=twinkling&fontAlignY=72" width="100%" alt="Thanks for visiting!" />
 </div>
